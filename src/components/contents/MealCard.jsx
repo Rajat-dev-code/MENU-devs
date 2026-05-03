@@ -1,13 +1,7 @@
-import type { Meal } from "@/data/menu";
-import { mealMeta } from "@/data/menu";
+// MealCard — one meal (breakfast/lunch/snacks/dinner) for a given day.
+import { mealMeta } from "../../data/menu";
 
-type Props = {
-  meal: Meal;
-  size?: "sm" | "md" | "lg";
-  className?: string;
-};
-
-export function MealCard({ meal, size = "md", className = "" }: Props) {
+export default function MealCard({ meal, size = "md", className = "" }) {
   const meta = mealMeta[meal.type];
   const pad = size === "lg" ? "p-6 sm:p-7" : size === "sm" ? "p-4" : "p-5";
 

@@ -1,3 +1,4 @@
+// Notes — small "good to know" info cards section.
 const notes = [
   { icon: "🥗", title: "Fresh & Seasonal", text: "Vegetables and fruits change weekly with seasonal availability." },
   { icon: "🍗", title: "Veg / Non-Veg Choice", text: "Each non-veg item has a paneer or chana alternative on request." },
@@ -5,7 +6,7 @@ const notes = [
   { icon: "💬", title: "Feedback Welcome", text: "Share suggestions with the mess committee — we listen every week." },
 ];
 
-export function Notes() {
+export default function Notes() {
   return (
     <section id="notes" className="container mx-auto px-4 sm:px-6 py-16">
       <h2 className="font-display text-3xl sm:text-4xl font-semibold mb-8">Good to know</h2>
@@ -22,16 +23,5 @@ export function Notes() {
         ))}
       </div>
     </section>
-  );
-}
-
-export function Footer() {
-  return (
-    <footer className="border-t border-border/60 mt-8">
-      <div className="container mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-muted-foreground">
-        <div>© 2025 HostelEats · MenuMate</div>
-        <div>Made with 🧡 for hungry hostelers</div>
-      </div>
-    </footer>
   );
 }

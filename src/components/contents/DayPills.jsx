@@ -1,11 +1,7 @@
-import { weekMenu } from "@/data/menu";
+// DayPills — horizontal pill buttons to switch the selected day.
+import { weekMenu } from "../../data/menu";
 
-type Props = {
-  active: string;
-  onChange: (day: string) => void;
-};
-
-export function DayPills({ active, onChange }: Props) {
+export default function DayPills({ active, onChange }) {
   return (
     <div className="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap">
       {weekMenu.map((d) => {

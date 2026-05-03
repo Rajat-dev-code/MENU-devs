@@ -1,14 +1,7 @@
-export type Meal = {
-  type: "Breakfast" | "Lunch" | "Snacks" | "Dinner";
-  items: string[];
-};
+// Boys' Hostel Mess Menu 2025
+// Plain JavaScript data module — imported by components.
 
-export type DayMenu = {
-  day: "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday" | "Saturday" | "Sunday";
-  meals: Meal[];
-};
-
-export const weekMenu: DayMenu[] = [
+export const weekMenu = [
   {
     day: "Monday",
     meals: [
@@ -74,9 +67,9 @@ export const weekMenu: DayMenu[] = [
   },
 ];
 
-export const mealMeta: Record<Meal["type"], { time: string; emoji: string; gradient: string }> = {
+export const mealMeta = {
   Breakfast: { time: "7:30 – 9:30 AM", emoji: "🌅", gradient: "from-[var(--peach)] to-[var(--terracotta)]" },
-  Lunch: { time: "12:30 – 2:30 PM", emoji: "🍛", gradient: "from-[var(--terracotta)] to-[var(--forest)]" },
-  Snacks: { time: "5:00 – 6:30 PM", emoji: "☕", gradient: "from-[var(--sage)] to-[var(--peach)]" },
-  Dinner: { time: "8:00 – 10:00 PM", emoji: "🌙", gradient: "from-[var(--forest)] to-[var(--terracotta)]" },
+  Lunch:     { time: "12:30 – 2:30 PM", emoji: "🍛", gradient: "from-[var(--terracotta)] to-[var(--forest)]" },
+  Snacks:    { time: "5:00 – 6:30 PM",  emoji: "☕", gradient: "from-[var(--sage)] to-[var(--peach)]" },
+  Dinner:    { time: "8:00 – 10:00 PM", emoji: "🌙", gradient: "from-[var(--forest)] to-[var(--terracotta)]" },
 };

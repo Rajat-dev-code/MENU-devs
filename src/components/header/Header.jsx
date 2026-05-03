@@ -1,4 +1,5 @@
-export function Header() {
+// Header component — top navigation bar with logo and section links.
+export default function Header() {
   return (
     <header className="sticky top-0 z-50 backdrop-blur-xl bg-background/70 border-b border-border/60">
       <div className="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">

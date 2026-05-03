@@ -1,6 +1,5 @@
-type Props = { todayName: string };
-
-export function Hero({ todayName }: Props) {
+// Hero — the big intro headline at the top of the page.
+export default function Hero({ todayName }) {
   return (
     <section className="container mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-8">
       <div className="max-w-3xl">
